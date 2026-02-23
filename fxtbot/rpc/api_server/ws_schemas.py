@@ -1,7 +1,10 @@
 from datetime import datetime
 from typing import Any, TypedDict
 
-from pandas import DataFrame
+try:
+    from pandas import DataFrame
+except Exception:
+    from typing import Any as DataFrame
 from pydantic import BaseModel, ConfigDict
 
 from fxtbot.constants import PairWithTimeframe
